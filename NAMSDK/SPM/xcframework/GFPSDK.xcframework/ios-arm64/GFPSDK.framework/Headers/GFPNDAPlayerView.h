@@ -24,6 +24,7 @@
 @class AVPlayerItemAccessLog;
 @class AVPlayerItem;
 @class GFPNDAAVPlayerView;
+@class GFPNDAPlayerItemBinding;
 
 NS_ASSUME_NONNULL_BEGIN
 
@@ -66,6 +67,15 @@ NS_ASSUME_NONNULL_BEGIN
 - (void)notifyStatusWith:(GFPNDAPlayerStatus)playerStatus;
 - (void)unregisterNotification;
 - (void)requestToPauseBeforeLoadWith:(BOOL)isEnable;
+
+- (nullable GFPNDAPlayerItemBinding *)currentItemBinding;
+
+/**
+ * item 만 떼고 붙인다. 플레이어 · 재생 상태 · 플레이어 옵저버는 유지한다.
+ * 이미 start 된 플레이어에 붙이면 item 옵저버를 바로 등록하고, 아니면 start 시점에 등록한다.
+ */
+- (void)detachPlayerItem;
+- (void)attachPlayerItem:(AVPlayerItem *)item;
 
 @end
 

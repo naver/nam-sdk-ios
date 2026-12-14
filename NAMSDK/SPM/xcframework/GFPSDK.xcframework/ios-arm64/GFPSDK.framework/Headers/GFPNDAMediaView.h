@@ -62,6 +62,7 @@ typedef NS_OPTIONS(NSInteger, GFPNDAMediaViewType) {
     GFPNDARichMediaViewTripleCrown = 110,
     GFPNDARichMediaViewImageExtendV3 = 111,
     GFPNDARichMediaViewNewVideoExtendV2Renewal = 112, // 동확플 V2 신규 디자인. 구 V2(107)와 별도 상품
+    GFPNDARichMediaViewVideoExtendV3DoubleCrownMark2 = 113, // 동영상 확장형 V3 더블크라운 Mark2(접힘 상태 어포던스 개선). 확장 상태는 109 와 같고 접힘 상태 구성·소재가 다르다
 
     GFPNDARendererMediaViewShoppingLabel = 1000,
     GFPNDARendererMediaViewSmartChannelFlicking = 1001,

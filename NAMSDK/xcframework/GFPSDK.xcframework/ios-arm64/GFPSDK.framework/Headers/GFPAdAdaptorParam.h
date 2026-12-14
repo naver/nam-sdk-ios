@@ -93,6 +93,11 @@ NS_ASSUME_NONNULL_BEGIN
  */
 @property(readonly, nonatomic, strong, nullable) GFPProviderRenderType renderType;
 
+/*
+ * 광고의 sizeType
+ */
+@property(readonly, nonatomic, strong, nullable) NSString *sizeType;
+
 /**
  * 중복 제어 관련 객체
  */

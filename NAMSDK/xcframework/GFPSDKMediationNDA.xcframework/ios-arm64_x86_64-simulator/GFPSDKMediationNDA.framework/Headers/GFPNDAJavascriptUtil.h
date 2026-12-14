@@ -26,6 +26,8 @@ typedef NS_OPTIONS(NSInteger, GFPNDAJavascriptType) {
     
     GFPNDAAdMuteEventRegister = 1 << 9,
     GFPNDAAdMuteTheme = 1 << 10,
+
+    GFPNDASizeChanged = 1 << 11,
 };
 
 NS_ASSUME_NONNULL_BEGIN

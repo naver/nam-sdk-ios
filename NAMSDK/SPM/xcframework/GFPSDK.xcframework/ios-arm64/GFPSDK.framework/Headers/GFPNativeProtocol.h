@@ -126,6 +126,12 @@
 
 @end
 
+typedef NS_ENUM(NSInteger, GFPNativeTemplateAdChoicesStyle) {
+    GFPNativeTemplateAdChoicesStyleDefault = 0,
+    GFPNativeTemplateAdChoicesStyleNN,
+    GFPNativeTemplateAdChoicesStyleNS,
+};
+
 @protocol GFPNativeTemplateViewProtocol <GFPNativeAssetViewProtocol>
 
 + (UIView * _Nullable)createView;
@@ -137,6 +143,7 @@
 
 - (CGFloat)estimateHeight;
 - (CGFloat)scaleRatio;
+- (GFPNativeTemplateAdChoicesStyle)adChoicesStyle;
 
 - (void)updateRenderingSetting:(GFPNativeBaseRenderingSetting * _Nullable)renderingSetting NS_SWIFT_NAME(updateRenderingSetting(renderingSetting:));
 - (void)updateAdStyleOptionWith:(GFPAdStyleOption * _Nullable)defaultOption darkOption:(GFPAdStyleOption * _Nullable)darkOption;

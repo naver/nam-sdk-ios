@@ -674,6 +674,45 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) GFPRendererU
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 @end
 
+/// WF 응답의 템플릿 사이즈(big)로 선택되는 기본 템플릿 뷰.
+/// <ul>
+///   <li>
+///     위에서부터 스폰서 행(+AdChoices) → 타이틀 → 미디어 → 서브문구/고지문구 → CTA 를 세로로 쌓는다. 없는 블록은 간격째 빠진다.
+///   </li>
+///   <li>
+///     미디어는 카드 폭 - 32 에 소재 비율대로 높이를 잡고, 카드 높이가 최대 740 을 넘지 않도록 미디어 높이를 줄인다 (빈 공간은 블러).
+///   </li>
+///   <li>
+///     CTA 는 광고에 관심(50% 노출)이 생기면 강조색으로 바뀐다.
+///   </li>
+/// </ul>
+SWIFT_CLASS_NAMED("GFPTemplateBigNativeView")
+@interface GFPTemplateBigNativeView : UIView
+- (nonnull instancetype)initWithFrame:(CGRect)frame OBJC_DESIGNATED_INITIALIZER;
+- (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder SWIFT_UNAVAILABLE;
+- (void)layoutSubviews;
+@end
+
+@interface GFPTemplateBigNativeView (SWIFT_EXTENSION(GFPSDKAdRenderer)) <GFPUserInterestDelegate>
+- (void)ad:(NSObject * _Null_unspecified)ad didChangeUserInterest:(BOOL)userInterest;
+@end
+
+@interface GFPTemplateBigNativeView (SWIFT_EXTENSION(GFPSDKAdRenderer)) <GFPNativeTemplateViewProtocol>
++ (UIView * _Nullable)createView SWIFT_WARN_UNUSED_RESULT;
+- (void)bindWith:(id <GFPNativeAssetProtocol> _Nullable)asset;
+- (void)changeStyleWith:(BOOL)isDarkMode;
+- (CGFloat)estimateHeight SWIFT_WARN_UNUSED_RESULT;
+- (GFPMediaView * _Nullable)mediaContainerView SWIFT_WARN_UNUSED_RESULT;
+- (UIImageView * _Nullable)iconContainerView SWIFT_WARN_UNUSED_RESULT;
+- (UILabel * _Nullable)titleAssetView SWIFT_WARN_UNUSED_RESULT;
+- (UILabel * _Nullable)advertiseAssetView SWIFT_WARN_UNUSED_RESULT;
+- (UILabel * _Nullable)bodyAssetView SWIFT_WARN_UNUSED_RESULT;
+- (UILabel * _Nullable)noticeAssetView SWIFT_WARN_UNUSED_RESULT;
+- (UILabel * _Nullable)ctaAssetView SWIFT_WARN_UNUSED_RESULT;
+- (UIView * _Nullable)adChoicesContainerView SWIFT_WARN_UNUSED_RESULT;
+- (GFPNativeTemplateAdChoicesStyle)adChoicesStyle SWIFT_WARN_UNUSED_RESULT;
+@end
+
 SWIFT_CLASS_NAMED("GFPTemplateDefaultNativeBannerView")
 @interface GFPTemplateDefaultNativeBannerView : UIView
 - (void)awakeFromNib;
@@ -722,6 +761,83 @@ SWIFT_CLASS_NAMED("GFPTemplateDefaultNativeView")
 - (void)bindWith:(id <GFPNativeAssetProtocol> _Nullable)asset;
 - (void)changeStyleWith:(BOOL)isDarkMode;
 - (CGFloat)estimateHeight SWIFT_WARN_UNUSED_RESULT;
+@end
+
+/// WF 응답의 템플릿 사이즈(middle)로 선택되는 기본 템플릿 뷰.
+/// <ul>
+///   <li>
+///     높이 가변: 헤더(타이틀+서브문구일 때) + max(미디어, 오른쪽 열) + CTA 버튼(있을 때)
+///   </li>
+///   <li>
+///     미디어 가로폭 130 고정. 가로형 소재는 130x130 영역에 맞추고 빈 공간은 블러, 세로형 소재는 비율대로 높이 증가
+///   </li>
+///   <li>
+///     미디어 오른쪽 열: 프로필 아이콘 + 광고주 명 → 텍스트. 미디어와 서로 세로 중앙 정렬
+///   </li>
+///   <li>
+///     CTA 는 광고에 관심(50% 노출)이 생기면 강조색으로 바뀜
+///   </li>
+/// </ul>
+SWIFT_CLASS_NAMED("GFPTemplateMiddleNativeView")
+@interface GFPTemplateMiddleNativeView : UIView
+- (nonnull instancetype)initWithFrame:(CGRect)frame OBJC_DESIGNATED_INITIALIZER;
+- (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder SWIFT_UNAVAILABLE;
+- (void)layoutSubviews;
+@end
+
+@interface GFPTemplateMiddleNativeView (SWIFT_EXTENSION(GFPSDKAdRenderer)) <GFPUserInterestDelegate>
+- (void)ad:(NSObject * _Null_unspecified)ad didChangeUserInterest:(BOOL)userInterest;
+@end
+
+@interface GFPTemplateMiddleNativeView (SWIFT_EXTENSION(GFPSDKAdRenderer)) <GFPNativeTemplateViewProtocol>
++ (UIView * _Nullable)createView SWIFT_WARN_UNUSED_RESULT;
+- (void)bindWith:(id <GFPNativeAssetProtocol> _Nullable)asset;
+- (void)changeStyleWith:(BOOL)isDarkMode;
+/// 미디어와 오른쪽 열 중 큰 높이를 기준으로 한다 (열 높이는 현재 폭 기준 텍스트 줄 수로 계산)
+- (CGFloat)estimateHeight SWIFT_WARN_UNUSED_RESULT;
+- (GFPMediaView * _Nullable)mediaContainerView SWIFT_WARN_UNUSED_RESULT;
+- (UIImageView * _Nullable)iconContainerView SWIFT_WARN_UNUSED_RESULT;
+- (UILabel * _Nullable)titleAssetView SWIFT_WARN_UNUSED_RESULT;
+- (UILabel * _Nullable)advertiseAssetView SWIFT_WARN_UNUSED_RESULT;
+- (UILabel * _Nullable)bodyAssetView SWIFT_WARN_UNUSED_RESULT;
+- (UILabel * _Nullable)noticeAssetView SWIFT_WARN_UNUSED_RESULT;
+- (UILabel * _Nullable)ctaAssetView SWIFT_WARN_UNUSED_RESULT;
+- (UIView * _Nullable)adChoicesContainerView SWIFT_WARN_UNUSED_RESULT;
+- (GFPNativeTemplateAdChoicesStyle)adChoicesStyle SWIFT_WARN_UNUSED_RESULT;
+@end
+
+/// WF 응답의 템플릿 사이즈(small)로 선택되는 기본 템플릿 뷰.
+/// <ul>
+///   <li>
+///     높이 90 고정, 미디어는 높이 74 고정에 소재 비율대로 가로폭 결정
+///   </li>
+///   <li>
+///     텍스트 조합: 타이틀(1줄) > 서브문구(body) > 고지문구(notice) 순으로 구성
+///   </li>
+///   <li>
+///     하단에 프로필 아이콘 + 광고주 명 노출
+///   </li>
+/// </ul>
+SWIFT_CLASS_NAMED("GFPTemplateSmallNativeView")
+@interface GFPTemplateSmallNativeView : UIView
+- (nonnull instancetype)initWithFrame:(CGRect)frame OBJC_DESIGNATED_INITIALIZER;
+- (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder SWIFT_UNAVAILABLE;
+- (void)layoutSubviews;
+@end
+
+@interface GFPTemplateSmallNativeView (SWIFT_EXTENSION(GFPSDKAdRenderer)) <GFPNativeTemplateViewProtocol>
++ (UIView * _Nullable)createView SWIFT_WARN_UNUSED_RESULT;
+- (void)bindWith:(id <GFPNativeAssetProtocol> _Nullable)asset;
+- (void)changeStyleWith:(BOOL)isDarkMode;
+- (CGFloat)estimateHeight SWIFT_WARN_UNUSED_RESULT;
+- (GFPMediaView * _Nullable)mediaContainerView SWIFT_WARN_UNUSED_RESULT;
+- (UIImageView * _Nullable)iconContainerView SWIFT_WARN_UNUSED_RESULT;
+- (UILabel * _Nullable)titleAssetView SWIFT_WARN_UNUSED_RESULT;
+- (UILabel * _Nullable)advertiseAssetView SWIFT_WARN_UNUSED_RESULT;
+- (UILabel * _Nullable)bodyAssetView SWIFT_WARN_UNUSED_RESULT;
+- (UILabel * _Nullable)noticeAssetView SWIFT_WARN_UNUSED_RESULT;
+- (UIView * _Nullable)adChoicesContainerView SWIFT_WARN_UNUSED_RESULT;
+- (GFPNativeTemplateAdChoicesStyle)adChoicesStyle SWIFT_WARN_UNUSED_RESULT;
 @end
 
 #endif // defined(__OBJC__)

@@ -187,6 +187,7 @@ NS_ASSUME_NONNULL_BEGIN
 @property (readonly, nonatomic, strong, nullable) NSString *renderType;
 @property (readonly, nonatomic, strong, nullable) NSString *layoutType;
 @property (readwrite, nonatomic, strong, nullable) NSString *creativeType;
+@property (readonly, nonatomic, strong, nullable) NSString *sizeType;
 @property (readonly, nonatomic, strong, nullable) NSNumber *vastMaxRedirect;
 @property (readonly, nonatomic, strong, nullable) GFPVastAdSkipInfo *vastSkipInfo;
 @property (readonly, nonatomic, strong, nullable) GFPAdInfoEvent *eventTracking;

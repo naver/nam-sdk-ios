@@ -85,6 +85,13 @@ typedef NSString *GFPProviderConnectionType NS_STRING_ENUM;
 FOUNDATION_EXPORT NSString *const GFPProviderConnectionTypeS2S;
 FOUNDATION_EXPORT NSString *const GFPProviderConnectionTypeC2S;
 
+typedef NSString *GFPProviderSizeType NS_STRING_ENUM;
+FOUNDATION_EXPORT NSString *const GFPProviderSizeTypeFullScreen;
+FOUNDATION_EXPORT NSString *const GFPProviderSizeTypeBig;
+FOUNDATION_EXPORT NSString *const GFPProviderSizeTypeMid;
+FOUNDATION_EXPORT NSString *const GFPProviderSizeTypeBand;
+FOUNDATION_EXPORT NSString *const GFPProviderSizeTypeFixed;
+
 @interface GFPProvider : NSObject
 
 @property (nonatomic, assign) BOOL isBlacklisted;

@@ -55,6 +55,10 @@ FOUNDATION_EXPORT const unsigned char GFPSDKVersionString[];
 #import <GFPSDK/GFPAdLoader.h>
 #import <GFPSDK/GFPAdLoaderDelegate.h>
 
+#import <GFPSDK/GFPUnifiedAdView.h>
+#import <GFPSDK/GFPUnifiedAdViewDelegate.h>
+#import <GFPSDK/GFPUnifiedAdOptions.h>
+
 #import <GFPSDK/GFPInterstitialAdAdapting.h>
 #import <GFPSDK/GFPBannerAdapting.h>
 #import <GFPSDK/GFPInterstitialAdManager.h>

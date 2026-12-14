@@ -30,7 +30,7 @@
 		</data>
 		<key>Headers/GFPAdAdaptorParam.h</key>
 		<data>
-		dncs+TUuuytdCL4jwvCcW8VYO8Y=
+		m8e4RRcYE6NA6pZJJbj4fpBLfpw=
 		</data>
 		<key>Headers/GFPAdAttachmentInfo.h</key>
 		<data>
@@ -178,7 +178,7 @@
 		</data>
 		<key>Headers/GFPCoreConfig.h</key>
 		<data>
-		arTJvHLT1TWb4PUu2PFhugR9vfs=
+		qaavEHD870xnU4scbDkJTWSQ4Q8=
 		</data>
 		<key>Headers/GFPDecorationView.h</key>
 		<data>
@@ -386,7 +386,7 @@
 		</data>
 		<key>Headers/GFPNDABannerView+GLAD.h</key>
 		<data>
-		hof0oWDZtj6lBpWz9p+rCrSRFNA=
+		BcPjVRQu9+Gpe4ogx/2SfNrzrrs=
 		</data>
 		<key>Headers/GFPNDABannerView+JSTAG.h</key>
 		<data>
@@ -398,7 +398,7 @@
 		</data>
 		<key>Headers/GFPNDABannerView+Private.h</key>
 		<data>
-		s6poZVbMsZomYHbpUltm++qEqjY=
+		Y6YlQr+QNb1rMcLUa3nuhxtCj+w=
 		</data>
 		<key>Headers/GFPNDABannerView.h</key>
 		<data>
@@ -418,7 +418,7 @@
 		</data>
 		<key>Headers/GFPNDAJavascriptUtil.h</key>
 		<data>
-		juSmUyfMW5x8cYzeJWId3UJz6EY=
+		HIHWZlaIInihXl8jmV1VxZF9AuU=
 		</data>
 		<key>Headers/GFPNDAMRAIDAudioProperties.h</key>
 		<data>
@@ -482,7 +482,7 @@
 		</data>
 		<key>Headers/GFPNDAMediaView.h</key>
 		<data>
-		D3YqNtd6lKWF0gacQfdl28W/cnY=
+		arobnlqA9XaFmvp5KNO3krMdpMg=
 		</data>
 		<key>Headers/GFPNDAMediaViewFactory.h</key>
 		<data>
@@ -568,6 +568,10 @@
 		<data>
 		NsSh9ADqpIWwqnTXsfXVjgNoy+g=
 		</data>
+		<key>Headers/GFPNDAPlayerItemBinding.h</key>
+		<data>
+		kqFOlsWNw31s3e493n9x0DjF1bE=
+		</data>
 		<key>Headers/GFPNDAPlayerKeywordView.h</key>
 		<data>
 		egA/aSENkoruHj36dDKOxEtfYp8=
@@ -582,7 +586,7 @@
 		</data>
 		<key>Headers/GFPNDAPlayerView.h</key>
 		<data>
-		n6pAZbbnc8CF7uwwrtyAnhw6D3g=
+		fLk2G+jTvZ9iBCbKzV9+n54j+Mg=
 		</data>
 		<key>Headers/GFPNDAReasonCollectionView.h</key>
 		<data>
@@ -666,7 +670,7 @@
 		</data>
 		<key>Headers/GFPNativeAdapting.h</key>
 		<data>
-		KwgL3vW2+noWzOSsFNjwsrarorY=
+		uFhI/lz/L6OAbbF2SfOpoP6VhPw=
 		</data>
 		<key>Headers/GFPNativeAdaptorDelegate.h</key>
 		<data>
@@ -682,11 +686,11 @@
 		</data>
 		<key>Headers/GFPNativeDetailInfo.h</key>
 		<data>
-		uW4/yKgwhK3XG2fB4nGXKweERKI=
+		GqdpXR+Map8TA5WU8UzsOMVTZnE=
 		</data>
 		<key>Headers/GFPNativeProtocol.h</key>
 		<data>
-		FBxOOQTJfPfJDKJYCjxlJMVu6eA=
+		pujF1dMO4Lg6zQNTPxO9eXd1rv8=
 		</data>
 		<key>Headers/GFPNativeProviderNDA.h</key>
 		<data>
@@ -738,7 +742,7 @@
 		</data>
 		<key>Headers/GFPProvider.h</key>
 		<data>
-		MW2viT786TIKBvOqYHXWSTg+lPE=
+		tw0NI7Wwwa6K/kPFmJx67PMsnjA=
 		</data>
 		<key>Headers/GFPProviderRequestInfo.h</key>
 		<data>
@@ -822,11 +826,11 @@
 		</data>
 		<key>Headers/GFPSDK-Swift.h</key>
 		<data>
-		XZyi0F7B/e4VPMIuKxSNWVE1LCU=
+		1Mvt0kEt/qPH25OwFJTkG3ofTzM=
 		</data>
 		<key>Headers/GFPSDK.h</key>
 		<data>
-		/f+viaHjLaCDaWeMDRbk03yWZks=
+		JK7dkBerZYTGELBIFlodyVFp2SI=
 		</data>
 		<key>Headers/GFPSDKMediationNDA.h</key>
 		<data>
@@ -855,6 +859,18 @@
 		<key>Headers/GFPURLSession.h</key>
 		<data>
 		5LcWMee/OqLQ5qyDQjfE0Jay+kQ=
+		</data>
+		<key>Headers/GFPUnifiedAdOptions.h</key>
+		<data>
+		lfHHXEM7Q8gjTUolYv+DK523hL4=
+		</data>
+		<key>Headers/GFPUnifiedAdView.h</key>
+		<data>
+		7bFGuHL7fT0uWBfsD2YqTkryx9o=
+		</data>
+		<key>Headers/GFPUnifiedAdViewDelegate.h</key>
+		<data>
+		NXanX5Y9QGrsjF8d3xOBspx94eo=
 		</data>
 		<key>Headers/GFPUserInterestDelegate.h</key>
 		<data>
@@ -970,7 +986,7 @@
 		</data>
 		<key>Headers/GFPWaterfallList.h</key>
 		<data>
-		96UfNDHx7B92OHYEC6Z+PXFx144=
+		oty6T4IeVOQfTCzAjwAymkI1Wso=
 		</data>
 		<key>Headers/NSDateComponentsFormatter+NDAPlayer.h</key>
 		<data>
@@ -986,43 +1002,43 @@
 		</data>
 		<key>Modules/GFPSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		mE42Zps7qi9viQ7iZ3pgbOslE8I=
+		oLnotwdxQBjVPPvMNUA+8xU/aa8=
 		</data>
 		<key>Modules/GFPSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ypbBzdqJhvpBXnh0oeIOLiOiM44=
+		VtJSpw11C4lZresTvZE6s6GJ11E=
 		</data>
 		<key>Modules/GFPSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		yMGs51Gg3Gzt1cTKF/tVNsFhxsQ=
+		xsCmdiYeqzHlZQnDZOC47y/cdYg=
 		</data>
 		<key>Modules/GFPSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ypbBzdqJhvpBXnh0oeIOLiOiM44=
+		VtJSpw11C4lZresTvZE6s6GJ11E=
 		</data>
 		<key>Modules/GFPSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		n0w/egm/H2YZ4RUM5vJqRz8uN6I=
+		PDIMPya1o6CtGmyy5DToL1wMQJg=
 		</data>
 		<key>Modules/GFPSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		mE42Zps7qi9viQ7iZ3pgbOslE8I=
+		oLnotwdxQBjVPPvMNUA+8xU/aa8=
 		</data>
 		<key>Modules/GFPSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		VTmWq+W3c+aVRLlvalrIycWDLjQ=
+		Mo389B51o1id2CTJBopny5YvFak=
 		</data>
 		<key>Modules/GFPSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		tVhOlJMWLAAIkoYx+QWwW/bGXxI=
+		QDBtaM+QnbhECGlrx1M5GZeQ0JQ=
 		</data>
 		<key>Modules/GFPSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		VTmWq+W3c+aVRLlvalrIycWDLjQ=
+		Mo389B51o1id2CTJBopny5YvFak=
 		</data>
 		<key>Modules/GFPSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		C4OKgXY7NbZq3xEsWlJI5PMGmOI=
+		38wAQzgYR0vSIdqksXEBhjJ1xeI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -1081,7 +1097,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			l0sotszKKlDangKKdIwW/wE4AonfA3wK8nEVHXxkqag=
+			hDNUIo3gW6SZ/RmHdTPH1UZMPBDb5+lOmL8PvqDWPtM=
 			</data>
 		</dict>
 		<key>Headers/GFPAdAttachmentInfo.h</key>
@@ -1340,7 +1356,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xm+4m4qJ664BVSPZsAPxqlCo0eJA3EDcKd6pXd7Zbv4=
+			NOps+lgGh8DT/s4FruS6SI0XlnYipHS8aj7aFS8Y4cI=
 			</data>
 		</dict>
 		<key>Headers/GFPDecorationView.h</key>
@@ -1704,7 +1720,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			b6Cd5nEUWau2uhCnnxgOi4XI8dd6NlebxTGK/Bj+dEY=
+			S9EWgpsoqW/dqO6AZiCAL1wihzCgHKQFYMwoM+szeAQ=
 			</data>
 		</dict>
 		<key>Headers/GFPNDABannerView+JSTAG.h</key>
@@ -1725,7 +1741,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			NmL3SZdAero+QIQIw/ZOxo4otGgZ0mt29CO5odmZ3CA=
+			fWtMxg7hc++gjcGfsheCWxjLxPOA98YwXlIb7ZRWCfs=
 			</data>
 		</dict>
 		<key>Headers/GFPNDABannerView.h</key>
@@ -1760,7 +1776,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VrjMwwavs50zNR3++0CKGORV+PzDNKppAaAL6TzTSLQ=
+			4DzCO85yKc2HXSIqbyBiTbu6dwAmwmpWVxoaR4r9m94=
 			</data>
 		</dict>
 		<key>Headers/GFPNDAMRAIDAudioProperties.h</key>
@@ -1872,7 +1888,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wsCUrqL+tr8HAAsQBYkxhgeZSzsQ2kEIGBUQ4fjRciA=
+			TZm/oVNM/J1vZERaISA/iiborhS83SQtrTCG/mrMJeM=
 			</data>
 		</dict>
 		<key>Headers/GFPNDAMediaViewFactory.h</key>
@@ -2022,6 +2038,13 @@
 			v9eDLvRtELyLZTvUnaziK2sjGDAAfLMCmofsk1P5jTo=
 			</data>
 		</dict>
+		<key>Headers/GFPNDAPlayerItemBinding.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			NRaLXODELWtGT9jdPtR2l+fVguYsVd2rkaU8QQV8oRg=
+			</data>
+		</dict>
 		<key>Headers/GFPNDAPlayerKeywordView.h</key>
 		<dict>
 			<key>hash2</key>
@@ -2047,7 +2070,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			myAZKIGGtE6IK9ju4930OzqKmi7vV8nSGHRzXE+esTw=
+			7iCMyEgeAjnBcks52r/L6raBHAGFHRWakrd+0yMvUEI=
 			</data>
 		</dict>
 		<key>Headers/GFPNDAReasonCollectionView.h</key>
@@ -2194,7 +2217,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ndd60iXW8Y1r7N3PDYMBUCPJVObA5GENSA9uN5JzRlk=
+			hznIFwneGwr8qXCXwROLB7jF8qItksLxHvscvynUztk=
 			</data>
 		</dict>
 		<key>Headers/GFPNativeAdaptorDelegate.h</key>
@@ -2222,14 +2245,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			b/aE9f1VM0k/7BnWr3F9n5Uus9z3Iz1PQ8ffDrPN8Ww=
+			fYBc7OZYtGa13IckR+NNH5FbshRzIm/GcUNMTHw8vV8=
 			</data>
 		</dict>
 		<key>Headers/GFPNativeProtocol.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8r3IWCOSQBmXqF6eIJwraZHHGJW2XsSEqD2YG9hEcrA=
+			wxwVSi34tie8RoUNmJGcyrDIyd2gQD9vR8IVCEMpYdQ=
 			</data>
 		</dict>
 		<key>Headers/GFPNativeProviderNDA.h</key>
@@ -2320,7 +2343,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1T3N07oSU5WXjG/qcXopzGRnGWC5qfjyZC/uRu86Vdk=
+			C04HTjY79kWpxydLhyyRWVRpTQbRNjHgtHtmmXgDMMo=
 			</data>
 		</dict>
 		<key>Headers/GFPProviderRequestInfo.h</key>
@@ -2467,14 +2490,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iAg6ySvPQjSqqowctWExGxfvOShD5j5j10iQBL+BdZo=
+			nT6khaf9ljtB7o6W2z8nbZOaXo7fyWIeerJoa8NYbmk=
 			</data>
 		</dict>
 		<key>Headers/GFPSDK.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			bxtR1F24RIJf7YG12QdPdY3TL2HTXzvSV0RlgSw4KXE=
+			9LBqcGWasEVpeBBXslsGcunVkhzS5QLxVHLbk9rxL3g=
 			</data>
 		</dict>
 		<key>Headers/GFPSDKMediationNDA.h</key>
@@ -2524,6 +2547,27 @@
 			<key>hash2</key>
 			<data>
 			oH/d82COOgMwgQ0cDfn21EqGPvTC+k+GcXV4Mgn1uAY=
+			</data>
+		</dict>
+		<key>Headers/GFPUnifiedAdOptions.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			DAwu7S2ahXuLJ/15Sofvx3lUvoTWiOpzEecHeuZSX5I=
+			</data>
+		</dict>
+		<key>Headers/GFPUnifiedAdView.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			A/6Ppbgu3ZrElFzyMBLtoBkSFAjkQeKe1Z64qKLlLes=
+			</data>
+		</dict>
+		<key>Headers/GFPUnifiedAdViewDelegate.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			lIDiOQ/683HviLuE4CxkvZhSW3kNKKXXS8RvdeVUAKM=
 			</data>
 		</dict>
 		<key>Headers/GFPUserInterestDelegate.h</key>
@@ -2726,7 +2770,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			X6a7cpU3u/t4WzX0R8Sy9N+rqlJJTQRWDUB2CVNXj4Q=
+			BupsxDI4M8FfOVPrP4wxxTfrL6Md0Sb76MK4kxQrvK8=
 			</data>
 		</dict>
 		<key>Headers/NSDateComponentsFormatter+NDAPlayer.h</key>
@@ -2747,70 +2791,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			S6XhmK50NdPBAG7a1YvrA+ILPqi9nziyHMForzA7gZU=
+			HSfOiv6fuJpUfiUhKqk8dUaWNBotUuVhxKjoAn9tOHs=
 			</data>
 		</dict>
 		<key>Modules/GFPSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LMyCouDiZcs9KSI6513veOnKAC4uopab4nNUvLjbWnY=
+			FQ5H97NvpS2lKtAxop5gIP/b8YGyJ5JrXaNhZyLYvh4=
 			</data>
 		</dict>
 		<key>Modules/GFPSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tcPoATiZS1cVClB8oax+Oy3l5eY18R8h/UwEerfABtQ=
+			yFu/6MkjBMk+Sh1MsZYKa7VCYkR8ZDKhLKxSH/X7td8=
 			</data>
 		</dict>
 		<key>Modules/GFPSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LMyCouDiZcs9KSI6513veOnKAC4uopab4nNUvLjbWnY=
+			FQ5H97NvpS2lKtAxop5gIP/b8YGyJ5JrXaNhZyLYvh4=
 			</data>
 		</dict>
 		<key>Modules/GFPSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XEOrv+kzYaM3C14VOt/yoJIh7N6YdDNrnksr8+M5jAg=
+			XKZ/3h75Havsbe51kRgvm87N0lUGNxdYNaucg4RFRm4=
 			</data>
 		</dict>
 		<key>Modules/GFPSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			S6XhmK50NdPBAG7a1YvrA+ILPqi9nziyHMForzA7gZU=
+			HSfOiv6fuJpUfiUhKqk8dUaWNBotUuVhxKjoAn9tOHs=
 			</data>
 		</dict>
 		<key>Modules/GFPSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			d3FdqyVmWqAWvc+D7kSB+HcAdMvYLLBtLEmEAAMFZnk=
+			1E0xzPc9uqlaCf0TmARupOrg9mP0ZBW2a7ZFgromTC8=
 			</data>
 		</dict>
 		<key>Modules/GFPSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9uqgxH5+R+hUhVXYyc8cOYGvoICUAY1F1kX65SWclek=
+			5rq0cJKyKF7IEcTG7/aECU6Td+MBV2EFJPzq8tSbQMs=
 			</data>
 		</dict>
 		<key>Modules/GFPSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			d3FdqyVmWqAWvc+D7kSB+HcAdMvYLLBtLEmEAAMFZnk=
+			1E0xzPc9uqlaCf0TmARupOrg9mP0ZBW2a7ZFgromTC8=
 			</data>
 		</dict>
 		<key>Modules/GFPSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			AAIX0Mws13BktQW88cFopcwFZK/M4obi8JXonITBy+A=
+			UerA75qepniuEIHx2BoCsanRQJQ2HWulUWAKcELb8mU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

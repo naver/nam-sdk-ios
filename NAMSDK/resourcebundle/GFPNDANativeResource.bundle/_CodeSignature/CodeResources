@@ -36,6 +36,10 @@
 		<data>
 		/Rx2yWFePdiwX+k5xY7TT1bhv9I=
 		</data>
+		<key>GFPNDAShoppingSearchPOCNDACell.nib</key>
+		<data>
+		gMq23DNJppNHuoSoXnz6u0+/TyE=
+		</data>
 		<key>GFPNDAShoppingSingleSlideCell.nib</key>
 		<data>
 		YznGZ8Wc5aPXM5Ot3D+Pk5n97NQ=
@@ -195,6 +199,13 @@
 			<key>hash2</key>
 			<data>
 			E69zCtBN5exX1CFvEUwwFwLshtvKYtLbhpA3VCQ0bao=
+			</data>
+		</dict>
+		<key>GFPNDAShoppingSearchPOCNDACell.nib</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Wirvp9kEqEbTqL10GKTcHSKZCTAaOWP3dqkUvfu4tIo=
 			</data>
 		</dict>
 		<key>GFPNDAShoppingSingleSlideCell.nib</key>

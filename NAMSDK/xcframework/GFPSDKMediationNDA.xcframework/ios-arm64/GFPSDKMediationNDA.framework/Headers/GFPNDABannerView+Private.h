@@ -40,6 +40,9 @@ NS_ASSUME_NONNULL_BEGIN
 
 @property (nonatomic, strong, nullable) NSTimer *exposureTimer;
 
+/// BridgeJS(gladmediator) 에 마지막으로 전달한 광고 영역(window 좌표). 같은 값은 다시 보내지 않는다.
+@property (nonatomic, assign) CGRect notifiedSizeChangedRect;
+
 - (void)landingAction:(NSString *)aURL;
 - (void)didWebViewLoadFinished;
 

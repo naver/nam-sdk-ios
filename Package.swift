@@ -17,7 +17,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/naver/nas-sdk-ios.git", .upToNextMinor(from: "1.6.1"))
+        .package(url: "https://github.com/naver/nas-sdk-ios.git", .upToNextMinor(from: "1.6.2"))
     ],
     targets: [
         // core

@@ -61,6 +61,7 @@ NS_ASSUME_NONNULL_BEGIN
 @optional
 
 - (NSString * _Nullable)adStyleVisualKey;
+- (NSString * _Nullable)adSizeType;
 
 - (void)updateMediaViewLayout;
 - (void)layoutSubviewsBySimpleViewChanged;

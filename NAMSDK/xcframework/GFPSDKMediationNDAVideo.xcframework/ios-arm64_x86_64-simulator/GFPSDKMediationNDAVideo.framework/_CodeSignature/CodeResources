@@ -52,6 +52,10 @@
 		<data>
 		NsSh9ADqpIWwqnTXsfXVjgNoy+g=
 		</data>
+		<key>Headers/GFPNDAPlayerItemBinding.h</key>
+		<data>
+		kqFOlsWNw31s3e493n9x0DjF1bE=
+		</data>
 		<key>Headers/GFPNDAPlayerKeywordView.h</key>
 		<data>
 		egA/aSENkoruHj36dDKOxEtfYp8=
@@ -66,7 +70,7 @@
 		</data>
 		<key>Headers/GFPNDAPlayerView.h</key>
 		<data>
-		n6pAZbbnc8CF7uwwrtyAnhw6D3g=
+		fLk2G+jTvZ9iBCbKzV9+n54j+Mg=
 		</data>
 		<key>Headers/GFPNDASearchKeywordView.h</key>
 		<data>
@@ -267,6 +271,13 @@
 			v9eDLvRtELyLZTvUnaziK2sjGDAAfLMCmofsk1P5jTo=
 			</data>
 		</dict>
+		<key>Headers/GFPNDAPlayerItemBinding.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			NRaLXODELWtGT9jdPtR2l+fVguYsVd2rkaU8QQV8oRg=
+			</data>
+		</dict>
 		<key>Headers/GFPNDAPlayerKeywordView.h</key>
 		<dict>
 			<key>hash2</key>
@@ -292,7 +303,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			myAZKIGGtE6IK9ju4930OzqKmi7vV8nSGHRzXE+esTw=
+			7iCMyEgeAjnBcks52r/L6raBHAGFHRWakrd+0yMvUEI=
 			</data>
 		</dict>
 		<key>Headers/GFPNDASearchKeywordView.h</key>

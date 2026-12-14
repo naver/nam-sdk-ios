@@ -26,7 +26,7 @@
 		</data>
 		<key>Headers/GFPAdAdaptorParam.h</key>
 		<data>
-		dncs+TUuuytdCL4jwvCcW8VYO8Y=
+		m8e4RRcYE6NA6pZJJbj4fpBLfpw=
 		</data>
 		<key>Headers/GFPAdAttachmentInfo.h</key>
 		<data>
@@ -166,7 +166,7 @@
 		</data>
 		<key>Headers/GFPCoreConfig.h</key>
 		<data>
-		arTJvHLT1TWb4PUu2PFhugR9vfs=
+		qaavEHD870xnU4scbDkJTWSQ4Q8=
 		</data>
 		<key>Headers/GFPDecorationView.h</key>
 		<data>
@@ -338,7 +338,7 @@
 		</data>
 		<key>Headers/GFPNativeAdapting.h</key>
 		<data>
-		KwgL3vW2+noWzOSsFNjwsrarorY=
+		uFhI/lz/L6OAbbF2SfOpoP6VhPw=
 		</data>
 		<key>Headers/GFPNativeAdaptorDelegate.h</key>
 		<data>
@@ -354,11 +354,11 @@
 		</data>
 		<key>Headers/GFPNativeDetailInfo.h</key>
 		<data>
-		uW4/yKgwhK3XG2fB4nGXKweERKI=
+		GqdpXR+Map8TA5WU8UzsOMVTZnE=
 		</data>
 		<key>Headers/GFPNativeProtocol.h</key>
 		<data>
-		FBxOOQTJfPfJDKJYCjxlJMVu6eA=
+		pujF1dMO4Lg6zQNTPxO9eXd1rv8=
 		</data>
 		<key>Headers/GFPNativeProviding.h</key>
 		<data>
@@ -406,7 +406,7 @@
 		</data>
 		<key>Headers/GFPProvider.h</key>
 		<data>
-		MW2viT786TIKBvOqYHXWSTg+lPE=
+		tw0NI7Wwwa6K/kPFmJx67PMsnjA=
 		</data>
 		<key>Headers/GFPProviderRequestInfo.h</key>
 		<data>
@@ -482,7 +482,7 @@
 		</data>
 		<key>Headers/GFPSDK.h</key>
 		<data>
-		/f+viaHjLaCDaWeMDRbk03yWZks=
+		JK7dkBerZYTGELBIFlodyVFp2SI=
 		</data>
 		<key>Headers/GFPStartEvent.h</key>
 		<data>
@@ -491,6 +491,18 @@
 		<key>Headers/GFPURLSession.h</key>
 		<data>
 		5LcWMee/OqLQ5qyDQjfE0Jay+kQ=
+		</data>
+		<key>Headers/GFPUnifiedAdOptions.h</key>
+		<data>
+		lfHHXEM7Q8gjTUolYv+DK523hL4=
+		</data>
+		<key>Headers/GFPUnifiedAdView.h</key>
+		<data>
+		7bFGuHL7fT0uWBfsD2YqTkryx9o=
+		</data>
+		<key>Headers/GFPUnifiedAdViewDelegate.h</key>
+		<data>
+		NXanX5Y9QGrsjF8d3xOBspx94eo=
 		</data>
 		<key>Headers/GFPUserInterestDelegate.h</key>
 		<data>
@@ -598,7 +610,7 @@
 		</data>
 		<key>Headers/GFPWaterfallList.h</key>
 		<data>
-		96UfNDHx7B92OHYEC6Z+PXFx144=
+		oty6T4IeVOQfTCzAjwAymkI1Wso=
 		</data>
 		<key>Headers/Swift-Enum.h</key>
 		<data>
@@ -698,7 +710,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			l0sotszKKlDangKKdIwW/wE4AonfA3wK8nEVHXxkqag=
+			hDNUIo3gW6SZ/RmHdTPH1UZMPBDb5+lOmL8PvqDWPtM=
 			</data>
 		</dict>
 		<key>Headers/GFPAdAttachmentInfo.h</key>
@@ -943,7 +955,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xm+4m4qJ664BVSPZsAPxqlCo0eJA3EDcKd6pXd7Zbv4=
+			NOps+lgGh8DT/s4FruS6SI0XlnYipHS8aj7aFS8Y4cI=
 			</data>
 		</dict>
 		<key>Headers/GFPDecorationView.h</key>
@@ -1244,7 +1256,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ndd60iXW8Y1r7N3PDYMBUCPJVObA5GENSA9uN5JzRlk=
+			hznIFwneGwr8qXCXwROLB7jF8qItksLxHvscvynUztk=
 			</data>
 		</dict>
 		<key>Headers/GFPNativeAdaptorDelegate.h</key>
@@ -1272,14 +1284,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			b/aE9f1VM0k/7BnWr3F9n5Uus9z3Iz1PQ8ffDrPN8Ww=
+			fYBc7OZYtGa13IckR+NNH5FbshRzIm/GcUNMTHw8vV8=
 			</data>
 		</dict>
 		<key>Headers/GFPNativeProtocol.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8r3IWCOSQBmXqF6eIJwraZHHGJW2XsSEqD2YG9hEcrA=
+			wxwVSi34tie8RoUNmJGcyrDIyd2gQD9vR8IVCEMpYdQ=
 			</data>
 		</dict>
 		<key>Headers/GFPNativeProviding.h</key>
@@ -1363,7 +1375,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1T3N07oSU5WXjG/qcXopzGRnGWC5qfjyZC/uRu86Vdk=
+			C04HTjY79kWpxydLhyyRWVRpTQbRNjHgtHtmmXgDMMo=
 			</data>
 		</dict>
 		<key>Headers/GFPProviderRequestInfo.h</key>
@@ -1496,7 +1508,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bxtR1F24RIJf7YG12QdPdY3TL2HTXzvSV0RlgSw4KXE=
+			9LBqcGWasEVpeBBXslsGcunVkhzS5QLxVHLbk9rxL3g=
 			</data>
 		</dict>
 		<key>Headers/GFPStartEvent.h</key>
@@ -1511,6 +1523,27 @@
 			<key>hash2</key>
 			<data>
 			oH/d82COOgMwgQ0cDfn21EqGPvTC+k+GcXV4Mgn1uAY=
+			</data>
+		</dict>
+		<key>Headers/GFPUnifiedAdOptions.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			DAwu7S2ahXuLJ/15Sofvx3lUvoTWiOpzEecHeuZSX5I=
+			</data>
+		</dict>
+		<key>Headers/GFPUnifiedAdView.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			A/6Ppbgu3ZrElFzyMBLtoBkSFAjkQeKe1Z64qKLlLes=
+			</data>
+		</dict>
+		<key>Headers/GFPUnifiedAdViewDelegate.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			lIDiOQ/683HviLuE4CxkvZhSW3kNKKXXS8RvdeVUAKM=
 			</data>
 		</dict>
 		<key>Headers/GFPUserInterestDelegate.h</key>
@@ -1699,7 +1732,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			X6a7cpU3u/t4WzX0R8Sy9N+rqlJJTQRWDUB2CVNXj4Q=
+			BupsxDI4M8FfOVPrP4wxxTfrL6Md0Sb76MK4kxQrvK8=
 			</data>
 		</dict>
 		<key>Headers/Swift-Enum.h</key>

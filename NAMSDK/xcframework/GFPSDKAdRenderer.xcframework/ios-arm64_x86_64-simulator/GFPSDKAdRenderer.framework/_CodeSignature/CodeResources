@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/GFPSDKAdRenderer-Swift.h</key>
 		<data>
-		UuRoPxgoJ36prvciCGut9M+nj/I=
+		iN9LEte2od1gJHISHETfMVs+jlI=
 		</data>
 		<key>Info.plist</key>
 		<data>
@@ -14,43 +14,43 @@
 		</data>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		kx46og2AznfCJfpeXh2INbjXwHU=
+		wqD7Bzq6PkQxnGYSnvZknguTHmg=
 		</data>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		TR4dDMqjFv8f1di4clBqVNNg6oo=
+		oSKqLcs/OlaiOVfgpgnnAwMH9kc=
 		</data>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		LEaYLWWAGU9kljxnZTOdCHRcxUs=
+		SQrgK+TjEtdjS3H+51xnscLKpFk=
 		</data>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		TR4dDMqjFv8f1di4clBqVNNg6oo=
+		oSKqLcs/OlaiOVfgpgnnAwMH9kc=
 		</data>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		PLJTkrMhQILQZlixP5sfhIxyZAA=
+		4k+OjEndrxgEziPNFXHB/8RWgFU=
 		</data>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		kx46og2AznfCJfpeXh2INbjXwHU=
+		wqD7Bzq6PkQxnGYSnvZknguTHmg=
 		</data>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		zbE6sVHzPSiTL75q0y+iKAVIU1s=
+		3GzuFiZwbBuuStLIhsf+83FnePw=
 		</data>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		JPsnM3j6lY+cjCj+coyYDq6f9Ls=
+		ZCYhY7qg/GbmmjUoXk/umOrApw4=
 		</data>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		zbE6sVHzPSiTL75q0y+iKAVIU1s=
+		3GzuFiZwbBuuStLIhsf+83FnePw=
 		</data>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		LJbYSRomlvpBtbf/X9fXDzK+j+Y=
+		RlCHY35RLeEku9R64e5ibMGfY1A=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -63,77 +63,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			yTJl9v7VLBOFYN6GzH+aOqCJ1rK+k64NPHfoZeyZIDA=
+			fWzkSTaTnQcbDo8lOGjQS69i3O80NKEyiPvsEh115nI=
 			</data>
 		</dict>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zld9KIVu7A7+Fg5m19hGOBAQmBIvZhtYZuCleOug7AI=
+			uP6BdF3ux66m0ZuHh5wCvJ1Q6Paae7C7fz+BmZqjuJs=
 			</data>
 		</dict>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4U54YNYoTGCaWsRXtznK7bK8ZoiLFz6QEzWdw/N3jT8=
+			GLC20qmRMtC/ZTQLPNw7a7SItERCyMU4n5cnsMeiu/E=
 			</data>
 		</dict>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sxwPrX4H3klrgPz2MIcZuwpaLaKXPTAEK/REHvq0Akw=
+			2+RvMsJEyLHo/AjKIodXOCjptroUTnNTDMU7nO9QmX8=
 			</data>
 		</dict>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4U54YNYoTGCaWsRXtznK7bK8ZoiLFz6QEzWdw/N3jT8=
+			GLC20qmRMtC/ZTQLPNw7a7SItERCyMU4n5cnsMeiu/E=
 			</data>
 		</dict>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sT/MJtQZStKxqJ5wqv6JtnHSVilfh/os5QhFC35OH4w=
+			CX4ONAUkMaT8n5kmm1Rfxr9q4ti4BMbB4jvH40PoBp4=
 			</data>
 		</dict>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zld9KIVu7A7+Fg5m19hGOBAQmBIvZhtYZuCleOug7AI=
+			uP6BdF3ux66m0ZuHh5wCvJ1Q6Paae7C7fz+BmZqjuJs=
 			</data>
 		</dict>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cAsKXUVtlKgEldRHQ9MgapMRiEwTzBodOHElQj6ZbNI=
+			2nCdsqcUEhu/4vjvjMhgkmyh/poY4mIRjx/7dmmi0lE=
 			</data>
 		</dict>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8f7aIQE4RtyIBObAo6fbjVwY8vKJB2+kuJuOr4s4rPI=
+			cmr9PCrltUt1HlhBZ0uqNvdlEH6p6ZgRmWOBvaTAM1E=
 			</data>
 		</dict>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cAsKXUVtlKgEldRHQ9MgapMRiEwTzBodOHElQj6ZbNI=
+			2nCdsqcUEhu/4vjvjMhgkmyh/poY4mIRjx/7dmmi0lE=
 			</data>
 		</dict>
 		<key>Modules/GFPSDKAdRenderer.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			eaZ0/Fku8qWSOiCF7wp5B3dbaB8Xcx5fEB7h5nB0uow=
+			r27Z/5OhIzBSdaaVjMyTCuB+/wUjZbHLjlVPeP+7Q/4=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

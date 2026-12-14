@@ -21,6 +21,7 @@
 @class GFPNativeAIInfo;
 @class GFPNativeAPIInfo;
 @class GFPNativeMetaInfo;
+@class GFPBadgeOption;
 
 NS_ASSUME_NONNULL_BEGIN
 
@@ -118,6 +119,11 @@ FOUNDATION_EXPORT NSString *const GFPRichExtendMediaRatioType16_9;
 
 @property (nonatomic, readonly, strong) NSDictionary<NSString *, GFPNativeMediaBadgeInfo *> *badges;
 
+/**
+ * ext.style — extraImage 를 뱃지 배경 위에 그릴 때 사용 (예: 쇼핑검색 슬롯 프로모션 라벨 이미지)
+ */
+@property (nonatomic, readonly, strong, nullable) GFPNativeStyleInfo *styleInfo;
+
 - (instancetype)init NS_UNAVAILABLE;
 - (instancetype _Nullable)initWithDictionary:(NSDictionary *_Nullable)aDict
                                         link:(GFPNativeLinkInfo *)link NS_DESIGNATED_INITIALIZER;
@@ -194,6 +200,7 @@ FOUNDATION_EXPORT NSString *const GFPRichExtendMediaRatioType16_9;
 @property (nonatomic, readonly, assign) float bgColorAlpha;
 @property (nonatomic, readonly, assign) float borderWidth;
 @property (nonatomic, readonly, assign) BOOL isBold;
+@property (nonatomic, readonly, strong, nullable) NSNumber *boldNumber;
 
 /**
  * For attributeString
@@ -333,6 +340,11 @@ FOUNDATION_EXPORT NSString *const GFPRichExtendMediaRatioType16_9;
 @property (nonatomic, weak) UIImage *image; //for renderer
 
 - (instancetype)initWithDict:(NSDictionary *)aDict link:(GFPNativeLinkInfo *)aLink isPredownload:(BOOL)isPredownload;
+
+/**
+ * ext.style 기반 뱃지 옵션. style 이 없으면 nil.
+ */
+- (GFPBadgeOption * _Nullable)badgeOptionWith:(BOOL)isDarkMode;
 
 @end
 

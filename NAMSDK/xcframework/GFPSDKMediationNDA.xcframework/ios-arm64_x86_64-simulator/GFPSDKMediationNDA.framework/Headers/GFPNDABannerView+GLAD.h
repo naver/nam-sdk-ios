@@ -19,6 +19,10 @@ NS_ASSUME_NONNULL_BEGIN
 - (void)notifyGladReadyEvent;
 - (void)updateFluidWidthSupported;
 - (void)notifyHostMetaChanged;
+- (void)notifySizeChanged;
+
+/// notifySizeChanged 페이로드({x, y, width, height}). 좌표는 소수점 반올림한 정수.
++ (NSDictionary<NSString *, NSNumber *> *)sizeChangedInfoWith:(CGRect)rect;
 - (void)handleGLADSchemeWith:(GFPSchemeComponent *)component;
 
 // admute.js
