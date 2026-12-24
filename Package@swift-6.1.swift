@@ -8,13 +8,18 @@ let releaseURL = "https://github.com/naver/nam-sdk-ios/releases/download"
 
 struct Adapter {
     let name: String
-    let versions: [(version: String, checksum: String)]
+    let versions: [(version: String, checksum: String)] // 최신 버전을 맨 앞에 둔다
     let product: String
     let package: String
     var hasResource = false
 
     var traits: [String] { versions.map { trait($0.version) } }
     var resource: String { "Mediation\(name)_Resource" }
+
+    // DSP 이름만 고르면(예: DFP) 최신 버전이 켜진다
+    var traitDefinitions: [Trait] {
+        [.trait(name: name, enabledTraits: [trait(versions[0].version)])] + traits.map { .trait(name: $0) }
+    }
 
     func trait(_ version: String) -> String {
         "\(name)_" + version.split(separator: ".").joined(separator: "_")
@@ -123,7 +128,7 @@ let package = Package(
             targets: ["Core", "AdRenderer_Resource", "MediationNDA_Resource", "MediationNDAVideo_Resource", "Mediation"]
         ),
     ],
-    traits: Set(adapters.flatMap(\.traits).map { .trait(name: $0) }),
+    traits: Set(adapters.flatMap(\.traitDefinitions)),
     dependencies: [
         .package(url: "https://github.com/naver/nas-sdk-ios.git", .upToNextMinor(from: "1.6.2")),
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", exact: "13.5.1"),

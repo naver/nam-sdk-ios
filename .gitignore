@@ -4,3 +4,5 @@
 Package.pins
 Swift/Cocoapods/Pods
 Swift/Cocoapods/SwiftSample.xcworkspace
+Swift/Cocoapods/Podfile.lock
+xcuserdata/
