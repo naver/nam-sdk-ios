@@ -1,5 +1,5 @@
 {
-  "originHash" : "cb73b0dd181bf576eef58e15fb4a3e7e80882e9eb87c6842608a31595c0f93be",
+  "originHash" : "905729982d1356878efeaf838b471ee720b04bf1a6555ce2816af2f9ffda248d",
   "pins" : [
     {
       "identity" : "applovin-max-swift-package",
@@ -47,15 +47,6 @@
       }
     },
     {
-      "identity" : "nam-sdk-ios",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/naver/nam-sdk-ios.git",
-      "state" : {
-        "revision" : "57376c63a002c8eff1bf156bfc54c5b4edf7b3ec",
-        "version" : "8.29.0"
-      }
-    },
-    {
       "identity" : "nas-sdk-ios",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/naver/nas-sdk-ios.git",
@@ -80,6 +71,15 @@
       "state" : {
         "revision" : "7daac26259185d5e375f3e2268d4310143be561e",
         "version" : "3.0.1"
+      }
+    },
+    {
+      "identity" : "swift-package-manager-google-interactive-media-ads-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/googleads/swift-package-manager-google-interactive-media-ads-ios.git",
+      "state" : {
+        "revision" : "3ab3dee61922cf4e024b9086f324f0737bc73339",
+        "version" : "3.31.0"
       }
     },
     {

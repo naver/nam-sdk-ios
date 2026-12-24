@@ -28,26 +28,6 @@
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES">
       <Testables>
-         <TestableReference
-            skipped = "NO">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "1FB55C982563B69D00486B6F"
-               BuildableName = "SwiftSampleTests.xctest"
-               BlueprintName = "SwiftSampleTests"
-               ReferencedContainer = "container:SwiftSample.xcodeproj">
-            </BuildableReference>
-         </TestableReference>
-         <TestableReference
-            skipped = "NO">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "1FB55CA32563B69D00486B6F"
-               BuildableName = "SwiftSampleUITests.xctest"
-               BlueprintName = "SwiftSampleUITests"
-               ReferencedContainer = "container:SwiftSample.xcodeproj">
-            </BuildableReference>
-         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction
