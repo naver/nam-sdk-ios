@@ -1,6 +1,6 @@
 source 'https://github.com/CocoaPods/Specs.git'
 
-platform :ios, '13.0'
+platform :ios, '15.0'
 
 def real_podspec # Real
   pod 'NAMSDK', '>= 8.0.0'
@@ -23,22 +23,22 @@ end
 
 
 def local_podspec # Local
-  pod 'NAMSDK', :path => "../"               # SDK 본체
-  pod 'NAMSDK/MediationNDA', :path => "../"
-  pod 'NAMSDK/MediationNDAVideo', :path => "../"
-  pod 'NAMSDK/MediationNDARich', :path => "../"
+  pod 'NAMSDK', :path => "../../"               # SDK 본체
+  pod 'NAMSDK/MediationNDA', :path => "../../"
+  pod 'NAMSDK/MediationNDAVideo', :path => "../../"
+  pod 'NAMSDK/MediationNDARich', :path => "../../"
 
-  pod 'NAMSDKMediationDFP', :path => "../"
-  pod 'NAMSDKMediationIMA', :path => "../"
-  pod 'NAMSDKMediationFAN', :path => "../"
-  pod 'NAMSDKMediationInMobi', :path => "../"
-  pod 'NAMSDKMediationUnity', :path => "../"
-  pod 'NAMSDKMediationAppLovin', :path => "../"
-  pod 'NAMSDKMediationVungle', :path => "../"
-  pod 'NAMSDKMediationDT', :path => "../"
-  pod 'NAMSDKMediationIronSource', :path => "../"
-  pod 'NAMSDKMediationAPS', :path => "../"
-  pod 'NAMSDKMediationLAN', :path => "../"
+  pod 'NAMSDKMediationDFP', :path => "../../"
+  pod 'NAMSDKMediationIMA', :path => "../../"
+  pod 'NAMSDKMediationFAN', :path => "../../"
+  pod 'NAMSDKMediationInMobi', :path => "../../"
+  pod 'NAMSDKMediationUnity', :path => "../../"
+  pod 'NAMSDKMediationAppLovin', :path => "../../"
+  pod 'NAMSDKMediationVungle', :path => "../../"
+  pod 'NAMSDKMediationDT', :path => "../../"
+  pod 'NAMSDKMediationIronSource', :path => "../../"
+  pod 'NAMSDKMediationAPS', :path => "../../"
+  pod 'NAMSDKMediationLAN', :path => "../../"
 end
 
 
@@ -65,7 +65,7 @@ post_install do |installer|
     
     target.build_configurations.each do |config|
       
-      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '13.0'  
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'  
 
     end
   end

@@ -1,5 +1,5 @@
 {
-  "originHash" : "ac52848279d3e1447c62720ae29dd3849358acf4c247339bc438ccd247f1ff03",
+  "originHash" : "cb73b0dd181bf576eef58e15fb4a3e7e80882e9eb87c6842608a31595c0f93be",
   "pins" : [
     {
       "identity" : "applovin-max-swift-package",
@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/inner-active/DTExchangeSDK-iOS-SPM.git",
       "state" : {
-        "revision" : "9d976c8661127c7d6b6e788ca505a5a145f6fc70",
-        "version" : "8.4.2"
+        "revision" : "14a6792285a47ebbe236c75418fa4782307da470",
+        "version" : "8.4.10"
       }
     },
     {
@@ -38,21 +38,12 @@
       }
     },
     {
-      "identity" : "kissxml",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/robbiehanson/KissXML.git",
-      "state" : {
-        "revision" : "990cdef080213b5a3f0d9709b845d553bd3ddb97",
-        "version" : "5.3.3"
-      }
-    },
-    {
       "identity" : "moloco-sdk-ios-spm",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/moloco/moloco-sdk-ios-spm.git",
       "state" : {
-        "revision" : "3b9223b181524f8a731a950fab17d5f2defffcba",
-        "version" : "4.6.1"
+        "revision" : "dc2afafb4e66f3c21fd32ccc926a25f0e772ea1a",
+        "version" : "4.10.0"
       }
     },
     {
@@ -60,8 +51,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/naver/nam-sdk-ios.git",
       "state" : {
-        "revision" : "9632faa689002da9700e3a2b6e5a54e2ecf1ea18",
-        "version" : "8.24.3"
+        "revision" : "57376c63a002c8eff1bf156bfc54c5b4edf7b3ec",
+        "version" : "8.29.0"
       }
     },
     {
@@ -69,17 +60,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/naver/nas-sdk-ios.git",
       "state" : {
-        "revision" : "15ae36649d04f06250b0acf5ecccd15a3b7440bb",
-        "version" : "1.5.8"
-      }
-    },
-    {
-      "identity" : "prebid-mobile-ios",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/prebid/prebid-mobile-ios.git",
-      "state" : {
-        "revision" : "a59bc756e22813ca76a55abda5db96edf9ede75e",
-        "version" : "3.2.1"
+        "revision" : "ed37b497f05fd7044d18f001da18f23e9839a937",
+        "version" : "1.6.3"
       }
     },
     {
@@ -123,8 +105,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/teads/TeadsSDK-iOS.git",
       "state" : {
-        "revision" : "6c7775123071bdda3c498ead81307003c131d51a",
-        "version" : "6.0.10"
+        "revision" : "d9fd547273f99f0d92e62a85df595f0d2a96e0a6",
+        "version" : "6.2.1"
       }
     },
     {
@@ -132,8 +114,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager.git",
       "state" : {
-        "revision" : "e80ae3da031d967a5c8ab449cb47748b4f3cf811",
-        "version" : "7.6.2"
+        "revision" : "2ede5c7e5cb5407a73bfa6c74e495866080ba1ab",
+        "version" : "7.7.4"
       }
     }
   ],

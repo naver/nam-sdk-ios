@@ -4,7 +4,7 @@ import PackageDescription
 let package = Package(
     name: "GFPSDKMediationTeads",
     platforms: [
-        .iOS(.v13),
+        .iOS(.v15),
     ],
     products: [
         .library(
@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/naver/nam-sdk-ios.git", .upToNextMajor(from: "8.22.0")),
-        .package(url: "https://github.com/teads/TeadsSDK-iOS.git", exact: "6.0.10"),
+        .package(url: "https://github.com/teads/TeadsSDK-iOS.git", exact: "6.2.1"),
     ],
     targets: [
         .binaryTarget(

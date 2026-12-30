@@ -4,7 +4,7 @@ import PackageDescription
 let package = Package(
     name: "GFPSDKMediationMoloco",
     platforms: [
-        .iOS(.v13),
+        .iOS(.v15),
     ],
     products: [
         .library(
@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/naver/nam-sdk-ios.git", .upToNextMajor(from: "8.22.0")),
-        .package(url: "https://github.com/moloco/moloco-sdk-ios-spm.git", exact: "4.6.1"),
+        .package(url: "https://github.com/moloco/moloco-sdk-ios-spm.git", exact: "4.10.0"),
     ],
     targets: [
         .binaryTarget(

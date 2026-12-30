@@ -1,13 +1,13 @@
 {
-  "originHash" : "b788fff42342d5321d1020c060eb9527605c5328d24b4905b7a5c9b76c6f9d54",
+  "originHash" : "d0fa8950a9f643224188b98c1ff6d69370e243b73bc0bf9933d4a14b86a384f2",
   "pins" : [
     {
       "identity" : "nas-sdk-ios",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/naver/nas-sdk-ios.git",
       "state" : {
-        "revision" : "15ae36649d04f06250b0acf5ecccd15a3b7440bb",
-        "version" : "1.5.8"
+        "revision" : "ed37b497f05fd7044d18f001da18f23e9839a937",
+        "version" : "1.6.3"
       }
     }
   ],
