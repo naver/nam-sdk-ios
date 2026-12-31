@@ -125,7 +125,7 @@ let package = Package(
         .library(
             name: "GFPSDK",
             type: .static,
-            targets: ["Core", "AdRenderer_Resource", "MediationNDA_Resource", "MediationNDAVideo_Resource", "Mediation"]
+            targets: ["GFPSDKCore", "GFPSDKAdRenderer_Resource", "GFPSDKMediationNDA_Resource", "GFPSDKMediationNDAVideo_Resource", "GFPSDKMediation"]
         ),
     ],
     traits: Set(adapters.flatMap(\.traitDefinitions)),
@@ -145,18 +145,18 @@ let package = Package(
     targets: [
         // core
         .binaryTarget(
-            name: "Core_Binary",
+            name: "GFPSDKCore_Binary",
             path: "NAMSDK/SPM/xcframework/GFPSDK.xcframework"
         ),
         .binaryTarget (
-            name: "OMSDK_Binary",
+            name: "GFPSDKOMSDK_Binary",
             path: "NAMSDK/xcframework/libraries/OMSDK_Navercorp.xcframework"
         ),
         .target(
-            name: "Core",
+            name: "GFPSDKCore",
             dependencies: [
-                "Core_Binary",
-                "OMSDK_Binary",
+                "GFPSDKCore_Binary",
+                "GFPSDKOMSDK_Binary",
                 .product(name: "NaverAdsServices", package: "nas-sdk-ios")
             ],
             path: "NAMSDK/SPM/Sources/Core",
@@ -166,14 +166,14 @@ let package = Package(
             ]
         ),
         .target(
-            name: "AdRenderer_Resource",
+            name: "GFPSDKAdRenderer_Resource",
             path: "NAMSDK/SPM/Sources/AdRenderer",
             resources: [
                 .process("../../../resourcebundle/GFPSDKRendererResource.bundle")
             ]
         ),
         .target(
-            name: "MediationNDA_Resource",
+            name: "GFPSDKMediationNDA_Resource",
             path: "NAMSDK/SPM/Sources/MediationNDA",
             resources: [
                 .process("../../../resourcebundle/GFPNDAMraidResource.bundle"),
@@ -181,7 +181,7 @@ let package = Package(
             ]
         ),
         .target(
-            name: "MediationNDAVideo_Resource",
+            name: "GFPSDKMediationNDAVideo_Resource",
             path: "NAMSDK/SPM/Sources/MediationNDAVideo",
             resources: [
                 .process("../../../resourcebundle/GFPNDAVideoResource.bundle"),
@@ -191,15 +191,15 @@ let package = Package(
         
         // mediation
         .target(
-            name: "Mediation",
-            dependencies: ["Core"] + adapters.flatMap(\.dependencies),
+            name: "GFPSDKMediation",
+            dependencies: ["GFPSDKCore"] + adapters.flatMap(\.dependencies),
             path: "AdMediationSDK/SPM/Sources/Mediation"
         ),
 
         // Test
         .testTarget(
             name: "GFPSDKTests",
-            dependencies: ["Core", "AdRenderer_Resource", "MediationNDA_Resource", "MediationNDAVideo_Resource"],
+            dependencies: ["GFPSDKCore", "GFPSDKAdRenderer_Resource", "GFPSDKMediationNDA_Resource", "GFPSDKMediationNDAVideo_Resource"],
             path: "NAMSDK/SPM/Tests"
         )
     ] + adapters.flatMap(\.targets)
