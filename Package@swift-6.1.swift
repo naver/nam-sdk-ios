@@ -85,8 +85,7 @@ let adapters = [
             product: "FBAudienceNetwork", package: "FBAudienceNetwork"),
     Adapter(name: "IMA",
             versions: [
-                ("3.31.0.4", "81c99fbb73935fadb524987ab8e1d05639bbfba3f1c93caf004c54939aff7ed9"),
-                ("3.31.0.3", "865632423229b7cfa03b5a0cddbc58708615b52828fdd278be4e825d2188cb1d"),
+                ("3.31.0.5", "5957c0d0178a6180fb4b3bcf643216ca139dd32fcf6b9ac7cd4f1eca072a957a"),
             ],
             product: "GoogleInteractiveMediaAds", package: "swift-package-manager-google-interactive-media-ads-ios", hasResource: true),
     Adapter(name: "LAN",
