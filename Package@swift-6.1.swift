@@ -26,6 +26,17 @@ struct Adapter {
     }
     func binary(_ version: String) -> String { "\(trait(version))_Binary" }
 
+    // 최신 어댑터와 서드파티 SDK 버전이 다른 이전 어댑터. SPM은 최신 SDK를 받으므로 버전을 검사한다
+    var outdated: [String] { versions.map(\.version).filter { sdk($0) != sdk(versions[0].version) } }
+    var sdkChecks: [SwiftSetting] {
+        outdated.map {
+            .define("\(trait($0))_requires_\(product)_" + sdk($0).joined(separator: "_"), .when(traits: [trait($0)]))
+        }
+    }
+
+    // 어댑터 버전은 <서드파티 SDK 버전>.<리비전> 형식이다
+    func sdk(_ version: String) -> [Substring] { version.split(separator: ".").dropLast() }
+
     // trait를 고른 어댑터와 그 서드파티 SDK만 앱에 들어간다
     var dependencies: [Target.Dependency] {
         [.product(name: product, package: package, condition: .when(traits: Set(traits)))]
@@ -114,6 +125,11 @@ let adapters = [
             product: "VungleAdsSDK", package: "VungleAdsSDK-SwiftPackageManager"),
 ]
 
+// 검사가 필요한 이전 어댑터를 고른 앱에서만 플러그인이 실행된다
+let outdatedTraits = Set(adapters.flatMap { adapter in adapter.outdated.map(adapter.trait) })
+let sdkCheckDependencies: [Target.Dependency] = outdatedTraits.isEmpty
+    ? [] : [.target(name: "GFPSDKMediationSDKCheck_Target", condition: .when(traits: outdatedTraits))]
+
 let package = Package(
     name: "GFPSDK",
 
@@ -191,8 +207,19 @@ let package = Package(
         // mediation
         .target(
             name: "GFPSDKMediation",
-            dependencies: ["GFPSDKCore"] + adapters.flatMap(\.dependencies),
+            dependencies: ["GFPSDKCore"] + adapters.flatMap(\.dependencies) + sdkCheckDependencies,
             path: "AdMediationSDK/SPM/Sources/Mediation"
+        ),
+        .target(
+            name: "GFPSDKMediationSDKCheck_Target",
+            path: "AdMediationSDK/SPM/Sources/MediationSDKCheck",
+            swiftSettings: adapters.flatMap(\.sdkChecks),
+            plugins: ["GFPSDKMediationSDKCheck"]
+        ),
+        .plugin(
+            name: "GFPSDKMediationSDKCheck",
+            capability: .buildTool(),
+            path: "AdMediationSDK/SPM/Plugins/GFPSDKMediationSDKCheck"
         ),
 
         // Test
