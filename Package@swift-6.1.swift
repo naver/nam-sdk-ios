@@ -14,7 +14,7 @@ struct Adapter {
     var hasResource = false
 
     var traits: [String] { versions.map { trait($0.version) } }
-    var resource: String { "Mediation\(name)_Resource" }
+    var resource: String { "GFPSDKMediation\(name)_Resource" }
 
     // DSP 이름만 고르면(예: DFP) 최신 버전이 켜진다
     var traitDefinitions: [Trait] {
@@ -44,7 +44,7 @@ struct Adapter {
         if hasResource {
             result.append(.target(
                 name: resource,
-                path: "AdMediationSDK/SPM/Sources/\(resource)",
+                path: "AdMediationSDK/SPM/Sources/Mediation\(name)_Resource",
                 resources: [.process("../../../\(name)/ResourceBundle/GFP\(name)Resource.bundle")]
             ))
         }
